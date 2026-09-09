@@ -4,7 +4,7 @@
 </div>
 
 <!-- Intro -->
-<h2 align="center">👨🏾‍💻 Software Engineer | 💻 Cybersecurity Enthusiast | ⚙️ DevOps Explorer</h2>
+<h2 align="center">👨🏾‍💻 Cybersecurity Enthusiast | Backend Software Developer </h2>
 
 <p align="center">
   <i>Driven by curiosity, inspired by impact — I build systems that matter.</i>
@@ -15,7 +15,7 @@
 <!-- About Me -->
 ###  About Me
 
-- Backend Software Engineer, Cybersecurity, and IT Student
+- Backend Software Developer, Cybersecurity, and IT Student
 - 🛠️ Passionate about building reliable backend systems & scalable tools
 - 🛡️ On a mission to become a **Cybersecurity & DevOps Engineer**
 - 🌍 Focused on developing **security-focused software** & **open-source tools**
